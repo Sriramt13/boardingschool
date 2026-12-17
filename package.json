@@ -1,0 +1,31 @@
+{
+  "name": "ecole-globale",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Redevelopment prototype for Ecole Globale International Girls' School, Dehradun",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "images:optimize": "node scripts/fetch-and-optimize-images.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.93.0",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "^16.5.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.2"
+  }
+}

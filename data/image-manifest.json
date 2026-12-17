@@ -1,0 +1,541 @@
+{
+  "/images/brand/ecole-globale-logo.png": {
+    "path": "/images/brand/ecole-globale-logo.png",
+    "width": 250,
+    "height": 84,
+    "sizeKb": 4.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1782451714/payload-media/logo-1_1782451714869.png"
+  },
+  "/images/brand/ecole-globale-favicon.png": {
+    "path": "/images/brand/ecole-globale-favicon.png",
+    "width": 192,
+    "height": 192,
+    "sizeKb": 16.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784618652/payload-media/favicon_1784618652381.png"
+  },
+  "/images/campus/ecole-globale-campus-dehradun.webp": {
+    "path": "/images/campus/ecole-globale-campus-dehradun.webp",
+    "width": 1080,
+    "height": 1920,
+    "sizeKb": 54.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1782724493/payload-media/hero-slider_1782724491296.jpg"
+  },
+  "/images/campus/ecole-globale-campus-aerial.webp": {
+    "path": "/images/campus/ecole-globale-campus-aerial.webp",
+    "width": 1080,
+    "height": 1920,
+    "sizeKb": 97.8,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1793766135/payload-media/hero-slider-3_1793766133905.jpg"
+  },
+  "/images/campus/ecole-globale-campus-grounds.webp": {
+    "path": "/images/campus/ecole-globale-campus-grounds.webp",
+    "width": 500,
+    "height": 281,
+    "sizeKb": 20.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1782547303/payload-media/main-home-slide-1_1782547301950.jpg"
+  },
+  "/images/campus/ecole-globale-campus-architecture.webp": {
+    "path": "/images/campus/ecole-globale-campus-architecture.webp",
+    "width": 1200,
+    "height": 675,
+    "sizeKb": 206.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784620544/payload-media/ecole-globale-international-girls-school_1784620543935.jpg"
+  },
+  "/images/campus/ecole-globale-campus-facilities.webp": {
+    "path": "/images/campus/ecole-globale-campus-facilities.webp",
+    "width": 600,
+    "height": 350,
+    "sizeKb": 26.5,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784006803/payload-media/campus-facilities_1784006803234.jpg"
+  },
+  "/images/campus/ecole-globale-inner-campus.webp": {
+    "path": "/images/campus/ecole-globale-inner-campus.webp",
+    "width": 1200,
+    "height": 675,
+    "sizeKb": 138.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1782460483/payload-media/inner-page-hero-img_1782460481628.jpg"
+  },
+  "/images/academics/girls-boarding-school-classroom.webp": {
+    "path": "/images/academics/girls-boarding-school-classroom.webp",
+    "width": 600,
+    "height": 350,
+    "sizeKb": 20.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784006791/payload-media/academic-excellence_1784006791746.jpg"
+  },
+  "/images/academics/cbse-board-results-2026.webp": {
+    "path": "/images/academics/cbse-board-results-2026.webp",
+    "width": 550,
+    "height": 688,
+    "sizeKb": 41.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784117579/payload-media/grade-xii-cbse-result_1784117579814.jpg"
+  },
+  "/images/academics/cambridge-a-level-results.webp": {
+    "path": "/images/academics/cambridge-a-level-results.webp",
+    "width": 768,
+    "height": 432,
+    "sizeKb": 32.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784116797/payload-media/a-level-result-cie-examination-series_1784116797831.webp"
+  },
+  "/images/academics/cambridge-igcse-results.webp": {
+    "path": "/images/academics/cambridge-igcse-results.webp",
+    "width": 614,
+    "height": 768,
+    "sizeKb": 38.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784092901/payload-media/igcse-level-result-cie-examination-series_1784092899151.jpg"
+  },
+  "/images/academics/ecole-globale-convocation.webp": {
+    "path": "/images/academics/ecole-globale-convocation.webp",
+    "width": 1000,
+    "height": 667,
+    "sizeKb": 79.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787052900/payload-media/convocation-image-1_1787052898934.jpg"
+  },
+  "/images/academics/alumnae-academic-success.webp": {
+    "path": "/images/academics/alumnae-academic-success.webp",
+    "width": 1000,
+    "height": 563,
+    "sizeKb": 82.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787054496/payload-media/alumnae-1_1787054496186.jpg"
+  },
+  "/images/academics/alumnae-university-pathways.webp": {
+    "path": "/images/academics/alumnae-university-pathways.webp",
+    "width": 1000,
+    "height": 667,
+    "sizeKb": 111.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787054197/payload-media/alumnae-2_1787054196539.jpg"
+  },
+  "/images/boarding/ecole-globale-boarding-house.webp": {
+    "path": "/images/boarding/ecole-globale-boarding-house.webp",
+    "width": 600,
+    "height": 350,
+    "sizeKb": 24.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784006815/payload-media/pastoral-care_1784006815568.jpg"
+  },
+  "/images/boarding/ecole-globale-safety-wellbeing.webp": {
+    "path": "/images/boarding/ecole-globale-safety-wellbeing.webp",
+    "width": 600,
+    "height": 350,
+    "sizeKb": 27.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784006768/payload-media/safety-wellbeing_1784006768853.jpg"
+  },
+  "/images/boarding/ecole-globale-pastoral-care-mentors.webp": {
+    "path": "/images/boarding/ecole-globale-pastoral-care-mentors.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 53.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785913157/payload-media/pastoral-care-1_1785913155747.png"
+  },
+  "/images/boarding/ecole-globale-residential-living.webp": {
+    "path": "/images/boarding/ecole-globale-residential-living.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 44.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785913173/payload-media/pastoral-care-2_1785913171675.png"
+  },
+  "/images/boarding/ecole-globale-dining-hall.webp": {
+    "path": "/images/boarding/ecole-globale-dining-hall.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 42.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785916949/payload-media/pastoral-care-5_1785916947530.png"
+  },
+  "/images/boarding/ecole-globale-infirmary-care.webp": {
+    "path": "/images/boarding/ecole-globale-infirmary-care.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 54.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785916969/payload-media/pastoral-care-6_1785916967363.png"
+  },
+  "/images/boarding/ecole-globale-student-life-morning.webp": {
+    "path": "/images/boarding/ecole-globale-student-life-morning.webp",
+    "width": 1000,
+    "height": 750,
+    "sizeKb": 114,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787054956/payload-media/life-at-ecole-1_1787054954785.jpg"
+  },
+  "/images/boarding/ecole-globale-student-life-community.webp": {
+    "path": "/images/boarding/ecole-globale-student-life-community.webp",
+    "width": 1000,
+    "height": 563,
+    "sizeKb": 146.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787054976/payload-media/life-at-ecole-2_1787054974510.jpg"
+  },
+  "/images/boarding/life-at-ecole-portrait.webp": {
+    "path": "/images/boarding/life-at-ecole-portrait.webp",
+    "width": 768,
+    "height": 1024,
+    "sizeKb": 40.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1782727049/payload-media/life-at-ecole-768x1024_1782727046672.png"
+  },
+  "/images/sports/ecole-globale-basketball.webp": {
+    "path": "/images/sports/ecole-globale-basketball.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 34.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785911084/payload-media/basketball-1_1785911083119.png"
+  },
+  "/images/sports/ecole-globale-swimming-pool.webp": {
+    "path": "/images/sports/ecole-globale-swimming-pool.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 29.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785911451/payload-media/ecole-globale-sports-1_1785911449582.png"
+  },
+  "/images/sports/ecole-globale-sports-arena.webp": {
+    "path": "/images/sports/ecole-globale-sports-arena.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 15,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785912373/payload-media/ecole-globale-sports-2_1785912371755.png"
+  },
+  "/images/sports/ecole-globale-athletics-track.webp": {
+    "path": "/images/sports/ecole-globale-athletics-track.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 34.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785912410/payload-media/ecole-globale-sports-3_1785912408685.png"
+  },
+  "/images/sports/ecole-globale-shooting-range.webp": {
+    "path": "/images/sports/ecole-globale-shooting-range.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 69.5,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785912424/payload-media/ecole-globale-sports-4_1785912422611.png"
+  },
+  "/images/sports/ecole-globale-tennis-courts.webp": {
+    "path": "/images/sports/ecole-globale-tennis-courts.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 49.9,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785912440/payload-media/ecole-globale-sports-5_1785912438416.png"
+  },
+  "/images/sports/ecole-globale-squash-badminton.webp": {
+    "path": "/images/sports/ecole-globale-squash-badminton.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 51.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785912454/payload-media/ecole-globale-sports-6_1785912452708.png"
+  },
+  "/images/sports/ecole-globale-team-sports.webp": {
+    "path": "/images/sports/ecole-globale-team-sports.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 24.6,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785912467/payload-media/ecole-globale-sports-7_1785912465537.png"
+  },
+  "/images/sports/ecole-globale-fitness-martial-arts.webp": {
+    "path": "/images/sports/ecole-globale-fitness-martial-arts.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 38.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1785912481/payload-media/ecole-globale-sports-8_1785912479761.png"
+  },
+  "/images/sports/ecole-globale-athletic-excellence.webp": {
+    "path": "/images/sports/ecole-globale-athletic-excellence.webp",
+    "width": 800,
+    "height": 450,
+    "sizeKb": 70.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786340777/payload-media/athletic-excellence-1_1786340777883.jpg"
+  },
+  "/images/sports/ecole-globale-sports-champions.webp": {
+    "path": "/images/sports/ecole-globale-sports-champions.webp",
+    "width": 800,
+    "height": 450,
+    "sizeKb": 38.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786340780/payload-media/athletic-excellence-2_1786340780287.jpg"
+  },
+  "/images/sports/ecole-globale-horse-riding.webp": {
+    "path": "/images/sports/ecole-globale-horse-riding.webp",
+    "width": 800,
+    "height": 450,
+    "sizeKb": 46.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787052540/payload-media/horse-riding_1787052538795.png"
+  },
+  "/images/sports/ecole-globale-equestrian-glory.webp": {
+    "path": "/images/sports/ecole-globale-equestrian-glory.webp",
+    "width": 703,
+    "height": 1280,
+    "sizeKb": 143.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1796475736/payload-media/equestrian-glory_1796475735321.jpg"
+  },
+  "/images/leadership/amarjeet-juneja.webp": {
+    "path": "/images/leadership/amarjeet-juneja.webp",
+    "width": 800,
+    "height": 533,
+    "sizeKb": 20.5,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1782822490/payload-media/amarjeet-juneja_1782822487970.jpg"
+  },
+  "/images/leadership/puja-pant.webp": {
+    "path": "/images/leadership/puja-pant.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 9.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1793692059/payload-media/puja-pant-2_1793692058644.jpg"
+  },
+  "/images/leadership/puja-pant-feature.webp": {
+    "path": "/images/leadership/puja-pant-feature.webp",
+    "width": 1000,
+    "height": 563,
+    "sizeKb": 38.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1793692211/payload-media/puja-pant_1793692210367.jpg"
+  },
+  "/images/leadership/kanchan-khandke.webp": {
+    "path": "/images/leadership/kanchan-khandke.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 8.8,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784009064/payload-media/kanchan-khandke-1_1784009064286.png"
+  },
+  "/images/leadership/sohni-juneja.webp": {
+    "path": "/images/leadership/sohni-juneja.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 8.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784009069/payload-media/sohni-juneja_1784009069196.jpg"
+  },
+  "/images/leadership/varun-kumar.webp": {
+    "path": "/images/leadership/varun-kumar.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 13.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784009074/payload-media/varun-kumar-1_1784009074746.png"
+  },
+  "/images/leadership/pooja-s-dixit.webp": {
+    "path": "/images/leadership/pooja-s-dixit.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 8.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786688857/payload-media/pooja-s-dixit_1786688856833.jpg"
+  },
+  "/images/leadership/nidhi-singh.webp": {
+    "path": "/images/leadership/nidhi-singh.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 6.6,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784009072/payload-media/ms-nidhi-singh_1784009071982.jpg"
+  },
+  "/images/leadership/toral-sharan.webp": {
+    "path": "/images/leadership/toral-sharan.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 10.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784009080/payload-media/toral-sahran_1784009080553.jpg"
+  },
+  "/images/leadership/richa-joshi.webp": {
+    "path": "/images/leadership/richa-joshi.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 7.8,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784009083/payload-media/mrs-richa-joshi-1_1784009083035.jpg"
+  },
+  "/images/leadership/shiv-lal-dogra.webp": {
+    "path": "/images/leadership/shiv-lal-dogra.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 6.9,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784009085/payload-media/shiv-lal-dogra_1784009085890.jpg"
+  },
+  "/images/leadership/virender-singh.webp": {
+    "path": "/images/leadership/virender-singh.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 12.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784009078/payload-media/mr-virender-1_1784009078202.jpg"
+  },
+  "/images/events/internationalism-global-exposure.webp": {
+    "path": "/images/events/internationalism-global-exposure.webp",
+    "width": 600,
+    "height": 350,
+    "sizeKb": 25.8,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784007044/payload-media/internationalism_1784007044698.jpg"
+  },
+  "/images/events/international-exchange-1.webp": {
+    "path": "/images/events/international-exchange-1.webp",
+    "width": 900,
+    "height": 675,
+    "sizeKb": 108.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787055019/payload-media/internationalism-1_1787055017674.jpg"
+  },
+  "/images/events/international-exchange-2.webp": {
+    "path": "/images/events/international-exchange-2.webp",
+    "width": 900,
+    "height": 900,
+    "sizeKb": 98.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787055040/payload-media/internationalism-2_1787055039141.jpg"
+  },
+  "/images/events/creative-pursuits-arts.webp": {
+    "path": "/images/events/creative-pursuits-arts.webp",
+    "width": 675,
+    "height": 450,
+    "sizeKb": 28.2,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1783078711/payload-media/ecole-globale-art-and-culture_1783078707896.jpg"
+  },
+  "/images/events/performing-arts-stage.webp": {
+    "path": "/images/events/performing-arts-stage.webp",
+    "width": 800,
+    "height": 450,
+    "sizeKb": 25.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786339546/payload-media/activities-clubs-4_1786339546690.jpg"
+  },
+  "/images/events/culture-traditions.webp": {
+    "path": "/images/events/culture-traditions.webp",
+    "width": 800,
+    "height": 450,
+    "sizeKb": 55.5,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786339552/payload-media/activities-clubs-6_1786339552038.jpg"
+  },
+  "/images/events/student-clubs-debate.webp": {
+    "path": "/images/events/student-clubs-debate.webp",
+    "width": 800,
+    "height": 533,
+    "sizeKb": 80.6,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786339560/payload-media/activities-clubs-1_1786339560171.jpg"
+  },
+  "/images/events/student-clubs-music.webp": {
+    "path": "/images/events/student-clubs-music.webp",
+    "width": 800,
+    "height": 533,
+    "sizeKb": 18.5,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786339562/payload-media/activities-clubs-2_1786339562792.jpg"
+  },
+  "/images/events/student-clubs-pottery.webp": {
+    "path": "/images/events/student-clubs-pottery.webp",
+    "width": 800,
+    "height": 450,
+    "sizeKb": 38.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786339543/payload-media/activities-clubs-3_1786339543824.jpg"
+  },
+  "/images/events/student-clubs-photography.webp": {
+    "path": "/images/events/student-clubs-photography.webp",
+    "width": 800,
+    "height": 450,
+    "sizeKb": 15.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1786339549/payload-media/activities-clubs-5_1786339549266.jpg"
+  },
+  "/images/events/yale-mun-delegation.webp": {
+    "path": "/images/events/yale-mun-delegation.webp",
+    "width": 900,
+    "height": 560,
+    "sizeKb": 58.7,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1796476352/payload-media/ecole-delegation-at-yale-mun_1796476350999.jpg"
+  },
+  "/images/events/dining-etiquette-finishing-school.webp": {
+    "path": "/images/events/dining-etiquette-finishing-school.webp",
+    "width": 1000,
+    "height": 563,
+    "sizeKb": 34.8,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1796476997/payload-media/a-dash-of-etiquette-a-pinch-of-fun-dining-with-grace_1796476994779.jpg"
+  },
+  "/images/blog/choosing-boarding-school-dehradun.webp": {
+    "path": "/images/blog/choosing-boarding-school-dehradun.webp",
+    "width": 960,
+    "height": 1707,
+    "sizeKb": 46.8,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1789644551/payload-media/latest-updates-image-1_1789644549981.jpg"
+  },
+  "/images/blog/benefits-girls-boarding-school.webp": {
+    "path": "/images/blog/benefits-girls-boarding-school.webp",
+    "width": 720,
+    "height": 1280,
+    "sizeKb": 87.6,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1789644644/payload-media/latest-updates-image-2_1789644643009.jpg"
+  },
+  "/images/blog/cbse-vs-cambridge-curriculum.webp": {
+    "path": "/images/blog/cbse-vs-cambridge-curriculum.webp",
+    "width": 720,
+    "height": 1280,
+    "sizeKb": 51.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1789644707/payload-media/latest-updates-image-3_1789644706178.jpg"
+  },
+  "/images/blog/boarding-school-daily-life.webp": {
+    "path": "/images/blog/boarding-school-daily-life.webp",
+    "width": 960,
+    "height": 1706,
+    "sizeKb": 53,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1789644772/payload-media/latest-updates-image-4_1789644771341.jpg"
+  },
+  "/images/blog/leadership-skills-boarding-school.webp": {
+    "path": "/images/blog/leadership-skills-boarding-school.webp",
+    "width": 960,
+    "height": 1707,
+    "sizeKb": 56.3,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1789644894/payload-media/latest-updates-image-5_1789644892738.jpg"
+  },
+  "/images/blog/boarding-school-admissions-guide.webp": {
+    "path": "/images/blog/boarding-school-admissions-guide.webp",
+    "width": 960,
+    "height": 1707,
+    "sizeKb": 66.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1789645019/payload-media/latest-updates-image-6_1789645018527.jpg"
+  },
+  "/images/blog/sports-holistic-education.webp": {
+    "path": "/images/blog/sports-holistic-education.webp",
+    "width": 640,
+    "height": 1136,
+    "sizeKb": 22.9,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1789645077/payload-media/latest-updates-image-7_1789645077100.jpg"
+  },
+  "/images/blog/safety-pastoral-care-boarding.webp": {
+    "path": "/images/blog/safety-pastoral-care-boarding.webp",
+    "width": 960,
+    "height": 1440,
+    "sizeKb": 135.5,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1790327998/payload-media/how-ecole-is-developing-an-mun-culture_1790327995201.jpg"
+  },
+  "/images/blog/india-no-1-girls-boarding-school.webp": {
+    "path": "/images/blog/india-no-1-girls-boarding-school.webp",
+    "width": 533,
+    "height": 800,
+    "sizeKb": 64.1,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1793013899/payload-media/cole-globale-crowned-india-s-no-1-girls-boarding-school_1793013898582.jpg"
+  },
+  "/images/blog/experiential-learning-europe.webp": {
+    "path": "/images/blog/experiential-learning-europe.webp",
+    "width": 960,
+    "height": 1440,
+    "sizeKb": 197.9,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1787989638/payload-media/experiential-learning-in-europe-1_1787989637035.jpg"
+  },
+  "/images/testimonials/gunisha-arora.webp": {
+    "path": "/images/testimonials/gunisha-arora.webp",
+    "width": 300,
+    "height": 300,
+    "sizeKb": 23.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784007962/payload-media/gunisha-arora-testimonial_1784007962249.jpg"
+  },
+  "/images/testimonials/rajat-dang.webp": {
+    "path": "/images/testimonials/rajat-dang.webp",
+    "width": 400,
+    "height": 460,
+    "sizeKb": 25,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784007634/payload-media/rajat-1_1784007634154.jpg"
+  },
+  "/images/testimonials/archana.webp": {
+    "path": "/images/testimonials/archana.webp",
+    "width": 400,
+    "height": 490,
+    "sizeKb": 12.9,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784008083/payload-media/archana_1784008083804.jpg"
+  },
+  "/images/testimonials/sara-bari.webp": {
+    "path": "/images/testimonials/sara-bari.webp",
+    "width": 400,
+    "height": 371,
+    "sizeKb": 16.9,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784007704/payload-media/sara1-1_1784007703938.jpg"
+  },
+  "/images/testimonials/izariya-khan.webp": {
+    "path": "/images/testimonials/izariya-khan.webp",
+    "width": 400,
+    "height": 267,
+    "sizeKb": 9.4,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784007732/payload-media/izariya-dasd_1784007731994.jpg"
+  },
+  "/images/testimonials/ananya-pande.webp": {
+    "path": "/images/testimonials/ananya-pande.webp",
+    "width": 400,
+    "height": 711,
+    "sizeKb": 32.8,
+    "sourceUrl": "https://res.cloudinary.com/dzpi2dpkl/image/upload/v1784007830/payload-media/ananya-pande_1784007830071.jpg"
+  }
+}
